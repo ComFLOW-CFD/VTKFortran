@@ -104,7 +104,22 @@ contains
   else
     n_tuples_ = size(x, dim=1)
   endif
-  code = encode_binary_dataarray(x=x)
+  select type (x)
+  type is (real(R8P))
+      code = encode_binary_dataarray(x=x)
+  type is (real(R4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I8P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I2P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I1P))
+      code = encode_binary_dataarray(x=x)
+  class default
+      error stop "Unsupported data type"
+  end select
   call self%write_dataarray_tag(data_type=data_type, n_components=n_components_, data_name=data_name, data_content=code, &
                                 n_tuples=n_tuples_)
   error = self%error
@@ -139,7 +154,22 @@ contains
   else
     n_tuples_ = size(x, dim=1)
   endif
-  code = encode_binary_dataarray(x=x)
+  select type (x)
+  type is (real(R8P))
+      code = encode_binary_dataarray(x=x)
+  type is (real(R4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I8P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I2P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I1P))
+      code = encode_binary_dataarray(x=x)
+  class default
+      error stop "Unsupported data type"
+  end select
   call self%write_dataarray_tag(data_type=data_type, n_components=n_components_, data_name=data_name, data_content=code, &
                                 n_tuples=n_tuples_)
   error = self%error
@@ -174,7 +204,22 @@ contains
   else
     n_tuples_ = size(x, dim=1)
   endif
-  code = encode_binary_dataarray(x=x)
+  select type (x)
+  type is (real(R8P))
+      code = encode_binary_dataarray(x=x)
+  type is (real(R4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I8P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I2P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I1P))
+      code = encode_binary_dataarray(x=x)
+  class default
+      error stop "Unsupported data type"
+  end select
   call self%write_dataarray_tag(data_type=data_type, n_components=n_components_, data_name=data_name, data_content=code, &
                                 n_tuples=n_tuples_)
   error = self%error
@@ -210,7 +255,22 @@ contains
   else
     n_tuples_ = size(x, dim=1)
   endif
-  code = encode_binary_dataarray(x=x)
+  select type (x)
+  type is (real(R8P))
+      code = encode_binary_dataarray(x=x)
+  type is (real(R4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I8P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I4P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I2P))
+      code = encode_binary_dataarray(x=x)
+  type is (integer(I1P))
+      code = encode_binary_dataarray(x=x)
+  class default
+      error stop "Unsupported data type"
+  end select
   call self%write_dataarray_tag(data_type=data_type, n_components=n_components_, data_name=data_name, data_content=code, &
                                 n_tuples=n_tuples_)
   error = self%error
